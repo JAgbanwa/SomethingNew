@@ -1,8 +1,13 @@
 # Validation performed on 28 November 2026
 
-The final package passed **27 tests**: six independent arithmetic tests,
-seventeen native arithmetic/protocol tests, and four CLI/process tests.
+The final package passed **28 tests**: six independent arithmetic tests,
+eighteen native arithmetic/protocol tests, and four CLI/process tests.
 The complete output is in [tests.txt](tests.txt).
+
+Version `1.0.1-booker375` also checks the case where an absolute coordinate cap
+lies below an entire gap's lower bound. The worker counts its already computed
+cube roots and reports zero candidates, preserving valid completion accounting.
+Both archived pilots below were rerun with this version.
 
 The checks include direct modular-root enumeration through 3125, local
 primitive witnesses with `v5(d)=3,4,5`, independent modulo-81 calculations,

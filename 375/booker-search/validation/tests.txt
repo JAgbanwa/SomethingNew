@@ -14,6 +14,7 @@ test_actual_deadline_returns_only_a_completed_prefix (test_native.NativeArithmet
 test_actual_signal_prefix_and_resume_equal_uninterrupted_run (test_native.NativeArithmetic.test_actual_signal_prefix_and_resume_equal_uninterrupted_run) ... ok
 test_adaptive_crt_is_exercised_and_preserves_hits (test_native.NativeArithmetic.test_adaptive_crt_is_exercised_and_preserves_hits) ... ok
 test_adjacent_tasks_preserve_hits_and_counters (test_native.NativeArithmetic.test_adjacent_tasks_preserve_hits_and_counters) ... ok
+test_cap_below_every_gap_lower_bound_completes_an_empty_region (test_native.NativeArithmetic.test_cap_below_every_gap_lower_bound_completes_an_empty_region) ... ok
 test_full_native_region_matches_python_reference (test_native.NativeArithmetic.test_full_native_region_matches_python_reference) ... ok
 test_global_z_cap_includes_its_endpoint_and_excludes_larger_hits (test_native.NativeArithmetic.test_global_z_cap_includes_its_endpoint_and_excludes_larger_hits) ... ok
 test_independent_coordinate_enumeration (test_native.NativeArithmetic.test_independent_coordinate_enumeration) ... ok
@@ -27,6 +28,6 @@ test_valid_contract_and_missing_terminal (test_native.NativeContract.test_valid_
 test_wrong_scope_gaps_counters_and_terminal_rejected (test_native.NativeContract.test_wrong_scope_gaps_counters_and_terminal_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 27 tests in 4.987s
+Ran 28 tests in 5.172s
 
 OK

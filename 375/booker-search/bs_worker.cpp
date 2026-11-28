@@ -60,7 +60,7 @@ using u64 = uint64_t;
 using u32 = uint32_t;
 __extension__ typedef unsigned __int128 u128;
 __extension__ typedef __int128 i128;
-constexpr const char* VERSION = "1.0.0-booker375";
+constexpr const char* VERSION = "1.0.1-booker375";
 constexpr const char* METHOD = "booker375-native-gap-v1";
 constexpr u64 D_STOP_MAX = (1ull << 63) / 243;
 constexpr u32 BLOCK = 1u << 16;            // d values per sieve block (per-d arrays stay cache-resident)
@@ -570,6 +570,9 @@ struct Search {
     bool reciprocity_active() const { return !c.no_reciprocity && std::llabs(c.k) == 375; }
 
     void scan_d(u64 d, const std::vector<u64>& rootsK, long long K, Counters& ct) {
+        // These roots were already computed even when an absolute z cap
+        // leaves no candidates. Keep gap/root accounting valid in that case.
+        ct.roots += rootsK.size();
         u128 zlo = static_cast<u128>(d) * 3847 / 1000;
         if (zlo < 1) zlo = 1;
         u128 zhi = static_cast<u128>(c.ratio_max) * d;
@@ -692,7 +695,6 @@ struct Search {
         };
 
         for (u64 r : rootsK) {
-            ++ct.roots;
             if (five_modulus && mulmod(mulmod(r % five_modulus, r % five_modulus, five_modulus), r % five_modulus, five_modulus) == five_target) {
                 ++ct.five_adic_rejected;
                 continue;

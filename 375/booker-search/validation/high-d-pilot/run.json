@@ -1,5 +1,5 @@
 {
-  "binary_sha256": "e8c1a4044a93a62fff3bdd29cd39e9987f1e42f859fb0b8d7d86fd46d6504dc1",
+  "binary_sha256": "b1cee2c8979499cbeb3d4dcf29456bd75792227e01ad701b4416da7a5a698f67",
   "k": "375",
   "options": {
     "adaptive_sieve": true,
@@ -15,8 +15,8 @@
   },
   "schema": "booker375-run-v1",
   "source_sha256": {
-    "booker_native.py": "e2f18544215f57210be252624307639d236ca721fd3acbf463201ba303f47323",
-    "bs_worker.cpp": "3d17cd749ce95d77ba777969cebdf4225296e97a8fe501f90b8ff6db4b84bddd",
+    "booker_native.py": "91c83303f2dad748c1b72d217a5b4fd917c1f2f9dac453e4f48dcaa82b8c83b8",
+    "bs_worker.cpp": "b9a4d54807d42ca0076c4ca8c1d344f3a9810d916b68820cd1a7b3131b3e2a1b",
     "reference_booker.py": "0e352a4f06c0392da74e83467cff0cbd3c55d782d7adc37b6f9e6f51207390b5",
     "search375.py": "74ebefddaa2eea85d375151b4044af04a79bd3a84e4fd20d00086c8f537b88e3"
   },
@@ -44,10 +44,10 @@
           "d_next": "1000000025000",
           "d_start": "1000000000000",
           "d_stop": "1000000025000",
-          "elapsed_seconds": 0.03439219200004118,
+          "elapsed_seconds": 0.027361364999705984,
           "file": "task-000000/attempt-000001.jsonl",
           "reason": "complete",
-          "sha256": "6d486416a096eee0e94e71605a3a8100aecf711a8c16ff3ed0557b45c034186b",
+          "sha256": "69b84e174e906ac33f6fed29e008484e0b97bd5a53fc0dead183f593668df6fd",
           "state": "complete"
         }
       ],
@@ -79,10 +79,10 @@
           "d_next": "1000000050000",
           "d_start": "1000000025000",
           "d_stop": "1000000050000",
-          "elapsed_seconds": 0.035791632000155005,
+          "elapsed_seconds": 0.02805546299987327,
           "file": "task-000001/attempt-000001.jsonl",
           "reason": "complete",
-          "sha256": "3dc8d397f1cff1a298bf74ba62a45897c7a5c21d78bd91b9afb2e83e245bb371",
+          "sha256": "c7f7a451145f395de3c664a061cbb144b108a6972b8488e22513d50fcabbde91",
           "state": "complete"
         }
       ],
@@ -114,10 +114,10 @@
           "d_next": "1000000075000",
           "d_start": "1000000050000",
           "d_stop": "1000000075000",
-          "elapsed_seconds": 0.028001537999898574,
+          "elapsed_seconds": 0.027455675999590312,
           "file": "task-000002/attempt-000001.jsonl",
           "reason": "complete",
-          "sha256": "b1a95fbb89ad95261847ec0a3f890c001074ea1fa5a475ec5e5b53b7abb8c004",
+          "sha256": "77c0ea000767c633d9f103a51d7690d3529ebb70007afa4b6784443a9e6fdcfe",
           "state": "complete"
         }
       ],
@@ -149,10 +149,10 @@
           "d_next": "1000000100000",
           "d_start": "1000000075000",
           "d_stop": "1000000100000",
-          "elapsed_seconds": 0.027881868000122267,
+          "elapsed_seconds": 0.02698585500002082,
           "file": "task-000003/attempt-000001.jsonl",
           "reason": "complete",
-          "sha256": "1c424b6472feb1ad065ff95d64019d3b87050d84b0d693027f3cca902655153e",
+          "sha256": "70cae00495c8309eb911ef8c2e22d637e7771fb691116fc089c82bc8005daf6a",
           "state": "complete"
         }
       ],

@@ -177,6 +177,18 @@ class NativeArithmetic(unittest.TestCase):
             self.assertTrue(all(abs(z) <= bound for x, y, z in hits(inside)))
             self.assertEqual(inside[0]["z_max"], str(bound))
 
+    def test_cap_below_every_gap_lower_bound_completes_an_empty_region(self):
+        for lower, upper, primitive, cap in ((5, 6, False, 18), (1, 101, True, 1)):
+            with self.subTest(lower=lower, upper=upper, primitive=primitive, cap=cap):
+                rows = list(iter_gap(lower, upper, 16, primitive=primitive,
+                                     z_max=cap, worker=self.worker))
+                totals = counts(rows)
+                self.assertEqual(rows[-1]["state"], "complete")
+                self.assertEqual(totals["d_total"], upper - lower)
+                self.assertGreaterEqual(totals["roots"], totals["d_live"])
+                self.assertEqual(totals["candidates"], 0)
+                self.assertEqual(hits(rows), set())
+
     def test_prime_power_roots_against_residue_enumeration(self):
         # The native diagnostic uses the sign K fixed by D modulo three.
         process = subprocess.run([str(self.worker), "--d-start", "1", "--d-stop", "3126",

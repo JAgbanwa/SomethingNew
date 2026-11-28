@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "bs_worker.cpp"
 DEFAULT_WORKER = ROOT / "build" / "bs_worker"
 BUILD_FLAGS = ("-O3", "-std=c++17")
-WORKER_VERSION = "1.0.0-booker375"
+WORKER_VERSION = "1.0.1-booker375"
 METHOD = "booker375-native-gap-v1"
 D_STOP_MAX = 2 ** 63 // 243
 RATIO_MAX = 2 ** 40
