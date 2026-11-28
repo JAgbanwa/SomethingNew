@@ -1,0 +1,32 @@
+test_cubic_reciprocity_condition_gives_one_class_modulo_81 (test_arithmetic.ArithmeticSpecialization.test_cubic_reciprocity_condition_gives_one_class_modulo_81) ... ok
+test_exact_five_valuation_is_constant_on_a_cube_root_progression (test_arithmetic.ArithmeticSpecialization.test_exact_five_valuation_is_constant_on_a_cube_root_progression) ... ok
+test_five_adic_filter_preserves_every_primitive_local_witness (test_arithmetic.ArithmeticSpecialization.test_five_adic_filter_preserves_every_primitive_local_witness) ... ok
+test_modulo_81_filter_keeps_all_locally_compatible_coordinates (test_arithmetic.ArithmeticSpecialization.test_modulo_81_filter_keeps_all_locally_compatible_coordinates) ... ok
+test_reference_includes_small_and_equal_coordinate_375_controls (test_arithmetic.ArithmeticSpecialization.test_reference_includes_small_and_equal_coordinate_375_controls) ... ok
+test_singular_five_power_roots_match_every_residue (test_arithmetic.ArithmeticSpecialization.test_singular_five_power_roots_match_every_residue) ... ok
+test_changed_options_or_saved_log_cannot_claim_verified_coverage (test_cli.SavedSearch.test_changed_options_or_saved_log_cannot_claim_verified_coverage) ... ok
+test_concurrent_launcher_cannot_overwrite_or_start_a_locked_run (test_cli.SavedSearch.test_concurrent_launcher_cannot_overwrite_or_start_a_locked_run) ... ok
+test_hard_kill_does_not_commit_partial_log_and_resume_restarts_the_gap (test_cli.SavedSearch.test_hard_kill_does_not_commit_partial_log_and_resume_restarts_the_gap) ... ok
+test_parallel_nonempty_run_and_completed_resume (test_cli.SavedSearch.test_parallel_nonempty_run_and_completed_resume) ... ok
+test_375_reciprocity_keeps_the_large_scaled_positive_control (test_native.NativeArithmetic.test_375_reciprocity_keeps_the_large_scaled_positive_control) ... ok
+test_375_tie_and_strict_primitive_output (test_native.NativeArithmetic.test_375_tie_and_strict_primitive_output) ... ok
+test_actual_deadline_returns_only_a_completed_prefix (test_native.NativeArithmetic.test_actual_deadline_returns_only_a_completed_prefix) ... ok
+test_actual_signal_prefix_and_resume_equal_uninterrupted_run (test_native.NativeArithmetic.test_actual_signal_prefix_and_resume_equal_uninterrupted_run) ... ok
+test_adaptive_crt_is_exercised_and_preserves_hits (test_native.NativeArithmetic.test_adaptive_crt_is_exercised_and_preserves_hits) ... ok
+test_adjacent_tasks_preserve_hits_and_counters (test_native.NativeArithmetic.test_adjacent_tasks_preserve_hits_and_counters) ... ok
+test_full_native_region_matches_python_reference (test_native.NativeArithmetic.test_full_native_region_matches_python_reference) ... ok
+test_global_z_cap_includes_its_endpoint_and_excludes_larger_hits (test_native.NativeArithmetic.test_global_z_cap_includes_its_endpoint_and_excludes_larger_hits) ... ok
+test_independent_coordinate_enumeration (test_native.NativeArithmetic.test_independent_coordinate_enumeration) ... ok
+test_large_known_target_three_representation (test_native.NativeArithmetic.test_large_known_target_three_representation) ... ok
+test_new_filters_preserve_nonempty_exact_search_results (test_native.NativeArithmetic.test_new_filters_preserve_nonempty_exact_search_results) ... ok
+test_prime_power_roots_against_residue_enumeration (test_native.NativeArithmetic.test_prime_power_roots_against_residue_enumeration) ... ok
+test_specialized_candidates_match_independent_congruence_filters (test_native.NativeArithmetic.test_specialized_candidates_match_independent_congruence_filters) ... ok
+test_limits_and_invalid_inputs_before_launch (test_native.NativeContract.test_limits_and_invalid_inputs_before_launch) ... ok
+test_nonzero_exit_trailing_record_and_forged_hit_rejected (test_native.NativeContract.test_nonzero_exit_trailing_record_and_forged_hit_rejected) ... ok
+test_valid_contract_and_missing_terminal (test_native.NativeContract.test_valid_contract_and_missing_terminal) ... ok
+test_wrong_scope_gaps_counters_and_terminal_rejected (test_native.NativeContract.test_wrong_scope_gaps_counters_and_terminal_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 4.987s
+
+OK

@@ -1,0 +1,65 @@
+{
+  "binary_sha256": "e8c1a4044a93a62fff3bdd29cd39e9987f1e42f859fb0b8d7d86fd46d6504dc1",
+  "counters": {
+    "candidates": "28128248",
+    "crt_lifted_classes": "46103",
+    "crt_survivors": "10707884",
+    "d_live": "17662",
+    "d_no_roots": "36205",
+    "d_skipped_mod3": "33333",
+    "d_skipped_prim": "12800",
+    "d_total": "100000",
+    "exact_checks": "900",
+    "five_adic_rejected": "2105",
+    "hits": "0",
+    "hits_primitive": "0",
+    "pass_2adic": "28128248",
+    "pass_residue": "900",
+    "roots": "48208"
+  },
+  "coverage": "Declared gap/ratio/sign region intersected with the optional |z| cap; not a whole coordinate box.",
+  "covered_intervals": [
+    {
+      "d_start": "1000000000000",
+      "d_stop": "1000000025000"
+    },
+    {
+      "d_start": "1000000025000",
+      "d_stop": "1000000050000"
+    },
+    {
+      "d_start": "1000000050000",
+      "d_stop": "1000000075000"
+    },
+    {
+      "d_start": "1000000075000",
+      "d_stop": "1000000100000"
+    }
+  ],
+  "distinct_unordered_solutions": 0,
+  "gaps_completed": "100000",
+  "k": "375",
+  "options": {
+    "adaptive_sieve": true,
+    "d_start": "1000000000000",
+    "d_stop": "1000000100000",
+    "k": "375",
+    "primitive": true,
+    "ratio_max": "65536",
+    "reciprocity": true,
+    "square_sieve": true,
+    "task_size": "25000",
+    "z_max": "0"
+  },
+  "primitive_solutions": 0,
+  "schema": "booker375-summary-v1",
+  "source_sha256": {
+    "booker_native.py": "e2f18544215f57210be252624307639d236ca721fd3acbf463201ba303f47323",
+    "bs_worker.cpp": "3d17cd749ce95d77ba777969cebdf4225296e97a8fe501f90b8ff6db4b84bddd",
+    "reference_booker.py": "0e352a4f06c0392da74e83467cff0cbd3c55d782d7adc37b6f9e6f51207390b5",
+    "search375.py": "74ebefddaa2eea85d375151b4044af04a79bd3a84e4fd20d00086c8f537b88e3"
+  },
+  "state": "complete",
+  "tasks_complete": 4,
+  "tasks_total": 4
+}

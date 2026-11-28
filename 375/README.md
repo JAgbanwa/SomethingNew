@@ -1,5 +1,16 @@
 # Choosing a search for 375
 
+## Dedicated Booker search for primitive 375
+
+[`booker-search/`](booker-search/) provides a direct `search375.py` command for
+finite primitive cube searches. It reuses the native gap worker and adds the
+375-specific modulo-81 reciprocity restriction, early exact 5-adic pruning,
+adaptive auxiliary-prime CRT sieving, an optional absolute `z` cap, parallel
+local tasks, and validated resume logs. Start with its
+[quick start](booker-search/README.md) and [coverage derivation](booker-search/METHOD.md).
+The archived pilots are implementation checks, not a claim to a new search
+frontier or a discovered primitive solution.
+
 **Use [`gap-search/`](gap-search/) for the first Charity Engine pilot.** It has a
 compiled C++/GMP worker, finite task manifests, restartable runs, exact hit
 verification, collection of covered intervals, and sampled reruns. Start with
@@ -107,3 +118,4 @@ machines. Its [installation guide](https://magma.maths.usyd.edu.au/magma/faq/ins
 describes a computer-specific pass file. Deploying Magma itself across CE workers requires a confirmed license
 and runtime arrangement; the compiled C++/GMP workers avoid assuming that such an
 arrangement already exists.
+

@@ -1,0 +1,165 @@
+{
+  "binary_sha256": "e8c1a4044a93a62fff3bdd29cd39e9987f1e42f859fb0b8d7d86fd46d6504dc1",
+  "k": "375",
+  "options": {
+    "adaptive_sieve": true,
+    "d_start": "1",
+    "d_stop": "1000001",
+    "k": "375",
+    "primitive": true,
+    "ratio_max": "1024",
+    "reciprocity": true,
+    "square_sieve": true,
+    "task_size": "250000",
+    "z_max": "0"
+  },
+  "schema": "booker375-run-v1",
+  "source_sha256": {
+    "booker_native.py": "e2f18544215f57210be252624307639d236ca721fd3acbf463201ba303f47323",
+    "bs_worker.cpp": "3d17cd749ce95d77ba777969cebdf4225296e97a8fe501f90b8ff6db4b84bddd",
+    "reference_booker.py": "0e352a4f06c0392da74e83467cff0cbd3c55d782d7adc37b6f9e6f51207390b5",
+    "search375.py": "74ebefddaa2eea85d375151b4044af04a79bd3a84e4fd20d00086c8f537b88e3"
+  },
+  "tasks": [
+    {
+      "attempts": [
+        {
+          "counters": {
+            "candidates": "1081343",
+            "crt_lifted_classes": "0",
+            "crt_survivors": "0",
+            "d_live": "58298",
+            "d_no_roots": "76369",
+            "d_skipped_mod3": "83333",
+            "d_skipped_prim": "32000",
+            "d_total": "250000",
+            "exact_checks": "26",
+            "five_adic_rejected": "4775",
+            "hits": "0",
+            "hits_primitive": "0",
+            "pass_2adic": "1081343",
+            "pass_residue": "26",
+            "roots": "119314"
+          },
+          "d_next": "250001",
+          "d_start": "1",
+          "d_stop": "250001",
+          "elapsed_seconds": 0.07597231199997623,
+          "file": "task-000000/attempt-000001.jsonl",
+          "reason": "complete",
+          "sha256": "bb106a5aa2d28f46c6c3ba08a6d057fc8114699164b68c5e6f1ecb5477967109",
+          "state": "complete"
+        }
+      ],
+      "d_next": "250001",
+      "d_start": "1",
+      "d_stop": "250001",
+      "id": 0
+    },
+    {
+      "attempts": [
+        {
+          "counters": {
+            "candidates": "1080975",
+            "crt_lifted_classes": "0",
+            "crt_survivors": "0",
+            "d_live": "56206",
+            "d_no_roots": "78461",
+            "d_skipped_mod3": "83333",
+            "d_skipped_prim": "32000",
+            "d_total": "250000",
+            "exact_checks": "27",
+            "five_adic_rejected": "4775",
+            "hits": "0",
+            "hits_primitive": "0",
+            "pass_2adic": "1080975",
+            "pass_residue": "27",
+            "roots": "119104"
+          },
+          "d_next": "500001",
+          "d_start": "250001",
+          "d_stop": "500001",
+          "elapsed_seconds": 0.07990036899991537,
+          "file": "task-000001/attempt-000001.jsonl",
+          "reason": "complete",
+          "sha256": "0260f13381149bb9761e7462d2a3fdb6316ea3859dd8c1a4b4d7039e0fdde540",
+          "state": "complete"
+        }
+      ],
+      "d_next": "500001",
+      "d_start": "250001",
+      "d_stop": "500001",
+      "id": 1
+    },
+    {
+      "attempts": [
+        {
+          "counters": {
+            "candidates": "1075682",
+            "crt_lifted_classes": "0",
+            "crt_survivors": "0",
+            "d_live": "55527",
+            "d_no_roots": "79139",
+            "d_skipped_mod3": "83334",
+            "d_skipped_prim": "32000",
+            "d_total": "250000",
+            "exact_checks": "40",
+            "five_adic_rejected": "4660",
+            "hits": "0",
+            "hits_primitive": "0",
+            "pass_2adic": "1075682",
+            "pass_residue": "40",
+            "roots": "118617"
+          },
+          "d_next": "750001",
+          "d_start": "500001",
+          "d_stop": "750001",
+          "elapsed_seconds": 0.07291788800012,
+          "file": "task-000002/attempt-000001.jsonl",
+          "reason": "complete",
+          "sha256": "2ae15a36e5114b4adb3ddd3d6cc6e6a5108e493d0fde6c17b31bbbbd81c4335e",
+          "state": "complete"
+        }
+      ],
+      "d_next": "750001",
+      "d_start": "500001",
+      "d_stop": "750001",
+      "id": 2
+    },
+    {
+      "attempts": [
+        {
+          "counters": {
+            "candidates": "1085856",
+            "crt_lifted_classes": "0",
+            "crt_survivors": "0",
+            "d_live": "55075",
+            "d_no_roots": "79592",
+            "d_skipped_mod3": "83333",
+            "d_skipped_prim": "32000",
+            "d_total": "250000",
+            "exact_checks": "25",
+            "five_adic_rejected": "4910",
+            "hits": "0",
+            "hits_primitive": "0",
+            "pass_2adic": "1085856",
+            "pass_residue": "25",
+            "roots": "119889"
+          },
+          "d_next": "1000001",
+          "d_start": "750001",
+          "d_stop": "1000001",
+          "elapsed_seconds": 0.07856865600001584,
+          "file": "task-000003/attempt-000001.jsonl",
+          "reason": "complete",
+          "sha256": "cb0418b6b8a703f1d307979503e1573b57aacf485a66203ae109fc96f80b6591",
+          "state": "complete"
+        }
+      ],
+      "d_next": "1000001",
+      "d_start": "750001",
+      "d_stop": "1000001",
+      "id": 3
+    }
+  ]
+}
