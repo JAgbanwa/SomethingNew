@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\ea023650333c6cceff7d47aa77806cfc\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{42C89ACE-C801-3762-A0C1-89789710B2D1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

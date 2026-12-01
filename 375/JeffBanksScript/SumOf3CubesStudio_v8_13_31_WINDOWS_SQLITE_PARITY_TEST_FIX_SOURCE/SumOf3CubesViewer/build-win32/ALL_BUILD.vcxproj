@@ -1,0 +1,329 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{D3E9C7C9-E466-36AC-B9B7-B58711D1D310}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer" "-BC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32" --check-stamp-file "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXCompiler.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXCompilerABI.cpp;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCompilerIdDetection.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerABI.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerId.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerSupport.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineRCCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindBinUtils.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseImplicitIncludeInfo.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseImplicitLinkInfo.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseLibraryArchitecture.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCCompiler.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystem.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestCompilerCommon.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestRCCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ADSP-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ARMCC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ARMClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\AppleClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Borland-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Clang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Cray-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CrayClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Diab-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\GHS-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IAR-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Intel-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\NVHPC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\OrangeC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\PGI-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\PathScale-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Renesas-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\SCO-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\TI-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\TIClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Tasking-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Watcom-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CompilerId\VS-10.vcxproj.in;C:\Program Files\CMake\share\cmake-4.3\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeDetermineLinkerId.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeInspectCXXLinker.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\FeatureTesting.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Determine-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Templates\CTestScript.cmake.in;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeCXXCompiler.cmake;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeRCCompiler.cmake;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer" "-BC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32" --check-stamp-file "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXCompiler.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXCompilerABI.cpp;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCompilerIdDetection.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerABI.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerId.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerSupport.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineRCCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindBinUtils.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseImplicitIncludeInfo.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseImplicitLinkInfo.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseLibraryArchitecture.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCCompiler.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystem.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestCompilerCommon.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestRCCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ADSP-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ARMCC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ARMClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\AppleClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Borland-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Clang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Cray-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CrayClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Diab-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\GHS-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IAR-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Intel-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\NVHPC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\OrangeC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\PGI-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\PathScale-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Renesas-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\SCO-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\TI-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\TIClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Tasking-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Watcom-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CompilerId\VS-10.vcxproj.in;C:\Program Files\CMake\share\cmake-4.3\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeDetermineLinkerId.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeInspectCXXLinker.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\FeatureTesting.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Determine-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Templates\CTestScript.cmake.in;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeCXXCompiler.cmake;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeRCCompiler.cmake;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer" "-BC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32" --check-stamp-file "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXCompiler.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXCompilerABI.cpp;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCompilerIdDetection.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerABI.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerId.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerSupport.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineRCCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindBinUtils.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseImplicitIncludeInfo.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseImplicitLinkInfo.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseLibraryArchitecture.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCCompiler.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystem.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestCompilerCommon.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestRCCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ADSP-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ARMCC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ARMClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\AppleClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Borland-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Clang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Cray-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CrayClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Diab-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\GHS-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IAR-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Intel-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\NVHPC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\OrangeC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\PGI-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\PathScale-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Renesas-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\SCO-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\TI-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\TIClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Tasking-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Watcom-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CompilerId\VS-10.vcxproj.in;C:\Program Files\CMake\share\cmake-4.3\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeDetermineLinkerId.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeInspectCXXLinker.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\FeatureTesting.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Determine-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Templates\CTestScript.cmake.in;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeCXXCompiler.cmake;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeRCCompiler.cmake;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer" "-BC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32" --check-stamp-file "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXCompiler.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXCompilerABI.cpp;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeCompilerIdDetection.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerABI.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerId.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineCompilerSupport.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineRCCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeDetermineSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindBinUtils.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseImplicitIncludeInfo.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseImplicitLinkInfo.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeParseLibraryArchitecture.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCCompiler.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystem.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestCompilerCommon.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeTestRCCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPack.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CPackComponent.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ADSP-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ARMCC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\ARMClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\AppleClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Borland-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Clang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Cray-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\CrayClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Diab-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\GHS-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IAR-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Intel-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\NVHPC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\OrangeC-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\PGI-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\PathScale-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Renesas-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\SCO-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\TI-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\TIClang-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Tasking-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\Watcom-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CompilerId\VS-10.vcxproj.in;C:\Program Files\CMake\share\cmake-4.3\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPython3.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeDetermineLinkerId.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CMakeInspectCXXLinker.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\FeatureTesting.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Determine-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-4.3\Templates\CPackConfig.cmake.in;C:\Program Files\CMake\share\cmake-4.3\Templates\CTestScript.cmake.in;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeCXXCompiler.cmake;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeRCCompiler.cmake;C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\4.3.0-rc1\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\ZERO_CHECK.vcxproj">
+      <Project>{F968D252-916A-358F-992A-5D38BAFF2240}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_audit.vcxproj">
+      <Project>{8DBD3E9B-A239-357F-BBA3-CBFEE4D79C62}</Project>
+      <Name>sum3_audit</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_audit_core.vcxproj">
+      <Project>{B495C4C5-3278-349E-8A17-735EDE54161A}</Project>
+      <Name>sum3_audit_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_audit_tests.vcxproj">
+      <Project>{6DDA322C-693A-3975-A947-F2D8CFA00298}</Project>
+      <Name>sum3_audit_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_cancellation_view_tests.vcxproj">
+      <Project>{2B1F8FCE-A394-36D6-9E99-20B0ADA6F3AA}</Project>
+      <Name>sum3_cancellation_view_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_complete_slice_stats_tests.vcxproj">
+      <Project>{D02B4786-DFEA-3882-AD72-3201A8E8769D}</Project>
+      <Name>sum3_complete_slice_stats_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_data.vcxproj">
+      <Project>{6FE2A5E8-C6B5-3291-8EA8-FFAD158AE33E}</Project>
+      <Name>sum3_data</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_data_tests.vcxproj">
+      <Project>{3B7ADFD1-7FB8-387C-B55E-33FB481D3147}</Project>
+      <Name>sum3_data_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_default_settings_tests.vcxproj">
+      <Project>{777B709F-8FE9-34F3-A84D-5907609DB963}</Project>
+      <Name>sum3_default_settings_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_delta_transport_tests.vcxproj">
+      <Project>{7BDE7FF7-9977-3FDF-8618-4F6AC5DA8680}</Project>
+      <Name>sum3_delta_transport_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_exact_k_calibration_tests.vcxproj">
+      <Project>{0B5094C1-8021-3544-AA16-D8C10CE840B3}</Project>
+      <Name>sum3_exact_k_calibration_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_exact_order_tests.vcxproj">
+      <Project>{38F871A5-B0E9-393F-A6CB-C2AE161474B1}</Project>
+      <Name>sum3_exact_order_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_fly_navigation_tests.vcxproj">
+      <Project>{7EEB7892-EDFC-327F-8C8C-00FC9D03D959}</Project>
+      <Name>sum3_fly_navigation_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_known_solution_z_tests.vcxproj">
+      <Project>{2675295A-337C-3FAB-ABF3-3946A8FD27F0}</Project>
+      <Name>sum3_known_solution_z_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_large_gmp_ratio_tests.vcxproj">
+      <Project>{8D9B89C9-B7DB-30CF-A97C-2658E0633CF1}</Project>
+      <Name>sum3_large_gmp_ratio_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_native_legacy_dump.vcxproj">
+      <Project>{C2BD0362-B4AF-3A22-A1BC-B29EFB44330E}</Project>
+      <Name>sum3_native_legacy_dump</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_native_scan_view_integrity_tests.vcxproj">
+      <Project>{75BD882C-D84E-34D5-9D8D-FA76ED4AD5E2}</Project>
+      <Name>sum3_native_scan_view_integrity_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_pottus_method_toggle_tests.vcxproj">
+      <Project>{10CEB755-12F4-36B2-B87B-595DCE605EE5}</Project>
+      <Name>sum3_pottus_method_toggle_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_preview_sampling_tests.vcxproj">
+      <Project>{54642C16-1F5B-3569-8024-8F3D2ACB5C4B}</Project>
+      <Name>sum3_preview_sampling_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_ratio_precision_tests.vcxproj">
+      <Project>{EDC27BDC-DDE3-388F-B628-BF4AC70E770C}</Project>
+      <Name>sum3_ratio_precision_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_real_db_tests.vcxproj">
+      <Project>{40CE8253-8D27-300D-942F-B9401FE467D9}</Project>
+      <Name>sum3_real_db_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_report.vcxproj">
+      <Project>{D162B1B7-7727-3A5A-95EE-0A4DE3BB5CF9}</Project>
+      <Name>sum3_report</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_research_views_tests.vcxproj">
+      <Project>{961DD9C1-4B85-3CE4-845C-1D39BD720C18}</Project>
+      <Name>sum3_research_views_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_scan_batch.vcxproj">
+      <Project>{8FF614C6-F08B-3F17-AFA2-8FE3DC209D7B}</Project>
+      <Name>sum3_scan_batch</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_scanner.vcxproj">
+      <Project>{4C914770-9A41-3C40-9FFB-F7612DCDA0FA}</Project>
+      <Name>sum3_scanner</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_scanner_tests.vcxproj">
+      <Project>{9C022D20-93D8-3CE0-96A3-8163FB0107FA}</Project>
+      <Name>sum3_scanner_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_scanner_ui.vcxproj">
+      <Project>{012885ED-6BB8-32D2-B2A8-38C3AE67C7D1}</Project>
+      <Name>sum3_scanner_ui</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_scene_bounds_tests.vcxproj">
+      <Project>{751F4100-DBA7-33FA-A655-A794F68E06D5}</Project>
+      <Name>sum3_scene_bounds_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_scientific_integrity_tests.vcxproj">
+      <Project>{61AA8325-9808-328C-A4BA-5578D8256BB4}</Project>
+      <Name>sum3_scientific_integrity_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_scientific_malformed_tests.vcxproj">
+      <Project>{9B870F27-B268-3EE7-850B-6BB15540FD2E}</Project>
+      <Name>sum3_scientific_malformed_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_signed_y_numeric_order_tests.vcxproj">
+      <Project>{36A90C57-89F6-3CB7-AEF0-67F59686ACE6}</Project>
+      <Name>sum3_signed_y_numeric_order_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_slice_core.vcxproj">
+      <Project>{D0B4377E-B6D7-3AC1-8A3F-46BCE58A8F0F}</Project>
+      <Name>sum3_slice_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_slice_stats.vcxproj">
+      <Project>{64228EAE-968C-3C84-A00B-3576C65B8B49}</Project>
+      <Name>sum3_slice_stats</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_sqlite_64bit_rowid_tests.vcxproj">
+      <Project>{A40B2602-F900-30F6-BFDE-D83B84516DF1}</Project>
+      <Name>sum3_sqlite_64bit_rowid_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_staged_output_tests.vcxproj">
+      <Project>{8D14B64F-ECB8-3D62-9252-B133C8D800A3}</Project>
+      <Name>sum3_staged_output_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_viewer_layout_tests.vcxproj">
+      <Project>{213A5E17-11DF-3EB8-A945-8C9005B06088}</Project>
+      <Name>sum3_viewer_layout_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sum3_visual_analytics_tests.vcxproj">
+      <Project>{5C9A6A8A-2A48-3749-80CC-B78BF4E9B0D0}</Project>
+      <Name>sum3_visual_analytics_tests</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Limited\Desktop\AI Projects\Pottus sumof3cubes\SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SumOf3CubesViewer\build-win32\sumof3cubes.vcxproj">
+      <Project>{5A3D662E-55EC-31C1-8F75-0DCBA84766B9}</Project>
+      <Name>sumof3cubes</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

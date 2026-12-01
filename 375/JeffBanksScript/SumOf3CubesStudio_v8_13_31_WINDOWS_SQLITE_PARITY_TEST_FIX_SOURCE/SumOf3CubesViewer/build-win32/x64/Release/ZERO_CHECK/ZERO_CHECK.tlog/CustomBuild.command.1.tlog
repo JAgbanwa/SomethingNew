@@ -1,0 +1,10 @@
+^C:\USERS\LIMITED\DESKTOP\AI PROJECTS\POTTUS SUMOF3CUBES\SUMOF3CUBESSTUDIO_V8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE\SUMOF3CUBESVIEWER\BUILD-WIN32\CMAKEFILES\EA023650333C6CCEFF7D47AA77806CFC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer" "-BC:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/SumOf3CubesViewer.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

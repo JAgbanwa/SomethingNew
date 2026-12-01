@@ -1,0 +1,39 @@
+SUMOF3CUBES | SCIENTIFIC DATASET AUDIT
+=====================================
+Database: data/examine.db
+Mode: FULL DATASET
+SQLite quick_check: ok
+Scanner status: not available (legacy or external dataset)
+Scanner metadata: not available (historical dataset)
+Version-8 scan sequence: not applicable
+Scan sequence mismatches: 0
+Rows in database: 205160
+Rows inspected: 205160
+Logical row SHA-256 (whole dataset): b3f586838afd8028d3af4ac802f90d54f5757cb53658906fca5dafba6698c21a
+
+Exact X^3 + Y^3 + Z^3 != stored K: 0
+Malformed/unsupported records: 0
+Outside CURRENT strict signed ratio domain: 64
+Stored XYRatio mismatches: 0
+Stored KPM (X+Y) mismatches: 0
+KPM field: present
+Different Z rounding from Studio exact nearest-root method: 102548
+
+IMPORTANT: A matching cube identity certifies a checked record's arithmetic,
+not the completeness of any search or the mathematical validity of
+visual structures. Historical Z rounding methods may differ.
+Historical ratio gates may also differ from the current exact gate.
+The scan's original exact row range and provenance are not inferred
+from the viewer's normalized visual coordinates.
+
+FIRST 10 EXAMPLES (up to 5 per category)
+rowid 3 | Z rounding | stored Z=-3, nearest Z=-4
+rowid 6 | Z rounding | stored Z=5, nearest Z=4
+rowid 8 | Z rounding | stored Z=6, nearest Z=5
+rowid 9 | Z rounding | stored Z=-5, nearest Z=-6
+rowid 12 | Z rounding | stored Z=7, nearest Z=6
+rowid 747 | ratio domain | Outside strict -cbrt(2)<X/Y<-1
+rowid 748 | ratio domain | Outside strict -cbrt(2)<X/Y<-1
+rowid 3129 | ratio domain | Outside strict -cbrt(2)<X/Y<-1
+rowid 3130 | ratio domain | Outside strict -cbrt(2)<X/Y<-1
+rowid 7149 | ratio domain | Outside strict -cbrt(2)<X/Y<-1
