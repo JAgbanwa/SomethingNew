@@ -1,0 +1,3 @@
+This source is byte-for-byte identical to the uploaded 3dlatticeplot_3(1).py.
+SHA-256: 201a243dae1459bb8d70222787eed2bec2e1b67f05df08b63ba7dc6e129abfd9
+Its code is a SQLite/Qt visualization only. It does not scan X/Y or calculate Z.

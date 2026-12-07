@@ -1,0 +1,522 @@
+Start testing: Nov 23 13:09 E. Australia Standard Time
+----------------------------------------------------------
+1/29 Testing: sum3_sqlite_64bit_rowid_bridge
+1/29 Test: sum3_sqlite_64bit_rowid_bridge
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_sqlite_64bit_rowid_tests.exe"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_sqlite_64bit_rowid_bridge" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+SQLite 64-bit rowid adapter: passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_sqlite_64bit_rowid_bridge" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_sqlite_64bit_rowid_bridge" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/29 Testing: sum3_atomic_export_no_clobber
+2/29 Test: sum3_atomic_export_no_clobber
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_staged_output_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_atomic_export_no_clobber" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_atomic_export_no_clobber" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_atomic_export_no_clobber" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/29 Testing: sum3_complete_source_slice_census
+3/29 Test: sum3_complete_source_slice_census
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_complete_slice_stats_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/data/examine.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_complete_source_slice_census" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.29 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_complete_source_slice_census" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_complete_source_slice_census" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/29 Testing: sum3_exact_dataset_audit
+4/29 Test: sum3_exact_dataset_audit
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_audit_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/data/examine.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_exact_dataset_audit" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Streaming scientific audit and corruption fixtures passed
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_exact_dataset_audit" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_exact_dataset_audit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/29 Testing: sum3_lowest_settings_at_startup
+5/29 Test: sum3_lowest_settings_at_startup
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_default_settings_tests.exe"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_lowest_settings_at_startup" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Startup Economy and bounded display-preview defaults passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_lowest_settings_at_startup" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_lowest_settings_at_startup" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/29 Testing: sum3_scanner_exact_math_and_sqlite
+6/29 Test: sum3_scanner_exact_math_and_sqlite
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_scanner_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_scanner_exact_math_and_sqlite" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Exact scanner arithmetic, bounds and SQLite output passed
+<end of output>
+Test time =   1.10 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_scanner_exact_math_and_sqlite" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_scanner_exact_math_and_sqlite" time elapsed: 00:00:01
+----------------------------------------------------------
+
+7/29 Testing: sum3_exact_vs_original_pottus_loop
+7/29 Test: sum3_exact_vs_original_pottus_loop
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_pottus_method_toggle_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_exact_vs_original_pottus_loop" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Two GMP-based Pottus root modes: randomized invariants, both 1000x1000 censuses, large inputs, checkpoint resume, independent audit passed
+<end of output>
+Test time =   4.16 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_exact_vs_original_pottus_loop" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_exact_vs_original_pottus_loop" time elapsed: 00:00:04
+----------------------------------------------------------
+
+8/29 Testing: sum3_known_solution_z_regression
+8/29 Test: sum3_known_solution_z_regression
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_known_solution_z_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/data/known_z_reference_subset.tsv"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_known_solution_z_regression" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+published arbitrary-K point differs from Pottus's K>=0 choice: row=5 known Z=11 K=934 scanner Z=8 K=115
+published arbitrary-K point differs from Pottus's K>=0 choice: row=6 known Z=10 K=669 scanner Z=7 K=12
+published arbitrary-K point differs from Pottus's K>=0 choice: row=7 known Z=9 K=458 scanner Z=7 K=72
+published arbitrary-K point differs from Pottus's K>=0 choice: row=8 known Z=8 K=295 scanner Z=7 K=126
+published arbitrary-K point differs from Pottus's K>=0 choice: row=9 known Z=7 K=174 scanner Z=6 K=47
+published arbitrary-K point differs from Pottus's K>=0 choice: row=26 known Z=10 K=272 scanner Z=9 K=1
+reference_rows=60 exact_known_K_Z_recovered=60 scanner_ratio_eligible=46 scanner_pottus_Z_matches=30 scanner_pottus_Z_differs=16 scanner_outside_domain=14
+PASS: all published reference identities, known-K perfect cube roots, and Pottus ceiling-root scanner checks on eligible coordinates.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_known_solution_z_regression" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_known_solution_z_regression" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/29 Testing: sum3_responsive_viewer_layout
+9/29 Test: sum3_responsive_viewer_layout
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_viewer_layout_tests.exe"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_responsive_viewer_layout" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Compact viewport layout and labels: PASS
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_responsive_viewer_layout" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_responsive_viewer_layout" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/29 Testing: sum3_research_views_exact_statistics
+10/29 Test: sum3_research_views_exact_statistics
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_research_views_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/data/examine.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_research_views_exact_statistics" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Real dataset: 205160 records, 995 slices, all accounted for
+Research map, exact low K, branch comparison and CSV checks passed
+<end of output>
+Test time =   1.44 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_research_views_exact_statistics" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_research_views_exact_statistics" time elapsed: 00:00:01
+----------------------------------------------------------
+
+11/29 Testing: sum3_visual_analytics
+11/29 Test: sum3_visual_analytics
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_visual_analytics_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/data/examine.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_visual_analytics" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Real DB: 18555 aggregate cells, 22400 inter-slice median strands, 20865 intra-slice segments
+Density aggregates and adjacent-slice K flow statistics: PASS
+<end of output>
+Test time =   1.14 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_visual_analytics" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_visual_analytics" time elapsed: 00:00:01
+----------------------------------------------------------
+
+12/29 Testing: sum3_renandreas_fly_navigation
+12/29 Test: sum3_renandreas_fly_navigation
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_fly_navigation_tests.exe"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_renandreas_fly_navigation" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Raw mouse look / inertial RenAndreas flight tests: PASS
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_renandreas_fly_navigation" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_renandreas_fly_navigation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/29 Testing: sum3_two_branch_preview_sampling
+13/29 Test: sum3_two_branch_preview_sampling
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_preview_sampling_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/data/examine.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_two_branch_preview_sampling" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Scientific preview retains both branches and exact low-K extrema
+<end of output>
+Test time =   2.81 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_two_branch_preview_sampling" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_two_branch_preview_sampling" time elapsed: 00:00:02
+----------------------------------------------------------
+
+14/29 Testing: sum3_cancellation_view_percent_math
+14/29 Test: sum3_cancellation_view_percent_math
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_cancellation_view_tests.exe"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_cancellation_view_percent_math" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+cancellation highlighting tests: passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_cancellation_view_percent_math" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_cancellation_view_percent_math" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/29 Testing: sum3_adjacent_slice_delta_transport
+15/29 Test: sum3_adjacent_slice_delta_transport
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_delta_transport_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_adjacent_slice_delta_transport" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+delta transport and low-K overlay tests: passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_adjacent_slice_delta_transport" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_adjacent_slice_delta_transport" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/29 Testing: sum3_exact_gmp_high_magnitude_ratio
+16/29 Test: sum3_exact_gmp_high_magnitude_ratio
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_large_gmp_ratio_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_exact_gmp_high_magnitude_ratio" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+GMP high-magnitude local XY ratio gradient verified
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_exact_gmp_high_magnitude_ratio" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_exact_gmp_high_magnitude_ratio" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/29 Testing: sum3_exact_global_ratio_2p53
+17/29 Test: sum3_exact_global_ratio_2p53
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_ratio_precision_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_exact_global_ratio_2p53" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+global XY ratio 2^53 precision: passed
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_exact_global_ratio_2p53" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_exact_global_ratio_2p53" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/29 Testing: sum3_global_projection_scene_bounds
+18/29 Test: sum3_global_projection_scene_bounds
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_scene_bounds_tests.exe"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_global_projection_scene_bounds" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_global_projection_scene_bounds" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_global_projection_scene_bounds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/29 Testing: sum3_exact_X_magnitude_order
+19/29 Test: sum3_exact_X_magnitude_order
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_exact_order_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/data/ordering_2p53.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_exact_X_magnitude_order" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+exact 2^53 ordering and mode separation: passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_exact_X_magnitude_order" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_exact_X_magnitude_order" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/29 Testing: sum3_exact_signed_y_numeric_order
+20/29 Test: sum3_exact_signed_y_numeric_order
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_signed_y_numeric_order_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_exact_signed_y_numeric_order" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+exact signed Y ordering and point budget: PASS
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_exact_signed_y_numeric_order" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_exact_signed_y_numeric_order" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/29 Testing: sum3_scientific_integrity_and_slice_identity
+21/29 Test: sum3_scientific_integrity_and_slice_identity
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_scientific_integrity_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/data/fixture.db" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/data/ordering_2p53.db" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/data/wrong_z_sign.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_scientific_integrity_and_slice_identity" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Scientific cubic integrity and exact slice identity: PASS
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_scientific_integrity_and_slice_identity" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_scientific_integrity_and_slice_identity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/29 Testing: sum3_exact_k_percentile_and_near_plane
+22/29 Test: sum3_exact_k_percentile_and_near_plane
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_exact_k_calibration_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/data/precision_k_scale.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_exact_k_percentile_and_near_plane" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Exact GMP p99 / near-plane classification / max-K fraction: PASS
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_exact_k_percentile_and_near_plane" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_exact_k_percentile_and_near_plane" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/29 Testing: sum3_native_scan_view_provenance_integrity
+23/29 Test: sum3_native_scan_view_provenance_integrity
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_native_scan_view_integrity_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_native_scan_view_provenance_integrity" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Native v8 scan provenance, Z minimality, ratio and KPM checks: PASS
+<end of output>
+Test time =   0.60 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_native_scan_view_provenance_integrity" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_native_scan_view_provenance_integrity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/29 Testing: sum3_scientific_rejects_malformed_source
+24/29 Test: sum3_scientific_rejects_malformed_source
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_scientific_malformed_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_scientific_rejects_malformed_source" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Scientific malformed source rejection: PASS
+<end of output>
+Test time =   0.14 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_scientific_rejects_malformed_source" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_scientific_rejects_malformed_source" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/29 Testing: sum3_data_tests
+25/29 Test: sum3_data_tests
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_data_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/data/fixture.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_data_tests" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+data pipeline tests: passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_data_tests" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_data_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/29 Testing: sum3_supplied_database_parity
+26/29 Test: sum3_supplied_database_parity
+Command: "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_real_db_tests.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/data/examine.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_supplied_database_parity" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+supplied examine.db parity: passed
+<end of output>
+Test time =   1.14 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_supplied_database_parity" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_supplied_database_parity" time elapsed: 00:00:01
+----------------------------------------------------------
+
+27/29 Testing: sum3_native_legacy_matches_unchanged_python
+27/29 Test: sum3_native_legacy_matches_unchanged_python
+Command: "C:/Users/Limited/AppData/Local/Programs/Python/Python313/python.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/verify_native_legacy_parity.py" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/legacy/3dlatticeplot_3.py" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_native_legacy_dump.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/data/examine.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_native_legacy_matches_unchanged_python" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Maximum |K|: 332.0
+Keeping only |K| <= 332.0
+Red highlight original K < 1000
+Computing per-slice XYRatio scaling...
+Rendered points after K filter: 8
+Unique |X| slices: 3
+Red highlighted K < 1000: 8
+Maximum |K|: 71.0
+Keeping only |K| <= 71.0
+Red highlight original K < 1000
+Computing per-slice XYRatio scaling...
+Rendered points after K filter: 4
+Unique |X| slices: 1
+Red highlighted K < 1000: 4
+Maximum |K|: 6e+36
+Keeping only |K| <= 6e+36
+Red highlight original K < 1000
+Computing per-slice XYRatio scaling...
+Rendered points after K filter: 4
+Unique |X| slices: 1
+Red highlighted K < 1000: 2
+Maximum |K|: 8.816763723536573e+47
+Keeping only |K| <= 8.816763723536573e+47
+Red highlight original K < 1000
+Computing per-slice XYRatio scaling...
+Rendered points after K filter: 4
+Unique |X| slices: 1
+Red highlighted K < 1000: 2
+Maximum |K|: 4411.0
+Keeping only |K| <= 4411.0
+Red highlight original K < 1000
+Computing per-slice XYRatio scaling...
+Rendered points after K filter: 512
+Unique |X| slices: 48
+Red highlighted K < 1000: 338
+PASS: unchanged original Python AST vs native C++: 8+4+4+4+512 records, synthetic and historical SQLite/LIMIT/projection/colors
+<end of output>
+Test time =   0.45 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_native_legacy_matches_unchanged_python" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_native_legacy_matches_unchanged_python" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/29 Testing: sum3_legacy_parity_sqlite_file_handles
+28/29 Test: sum3_legacy_parity_sqlite_file_handles
+Command: "C:/Users/Limited/AppData/Local/Programs/Python/Python313/python.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/test_legacy_parity_sqlite_lifetime.py" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/legacy/3dlatticeplot_3.py" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32/Release/sum3_native_legacy_dump.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/data/examine.db"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_legacy_parity_sqlite_file_handles" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Maximum |K|: 34.0
+Keeping only |K| <= 34.0
+Red highlight original K < 1000
+Computing per-slice XYRatio scaling...
+Rendered points after K filter: 2
+Unique |X| slices: 1
+Red highlighted K < 1000: 2
+Maximum |K|: 34.0
+Keeping only |K| <= 34.0
+Red highlight original K < 1000
+Computing per-slice XYRatio scaling...
+Rendered points after K filter: 4
+Unique |X| slices: 2
+Red highlighted K < 1000: 4
+PASS: both legacy differential test paths close SQLite connections explicitly
+<end of output>
+Test time =   0.54 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_legacy_parity_sqlite_file_handles" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_legacy_parity_sqlite_file_handles" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/29 Testing: sum3_legacy_original_source_integrity
+29/29 Test: sum3_legacy_original_source_integrity
+Command: "C:/Users/Limited/AppData/Local/Programs/Python/Python313/python.exe" "C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/tests/verify_legacy_reference.py"
+Directory: C:/Users/Limited/Desktop/AI Projects/Pottus sumof3cubes/SumOf3CubesStudio_v8_13_31_WINDOWS_SQLITE_PARITY_TEST_FIX_SOURCE/SumOf3CubesViewer/build-win32
+"sum3_legacy_original_source_integrity" start time: Nov 23 13:09 E. Australia Standard Time
+Output:
+----------------------------------------------------------
+Legacy original Python bytes and scanner CLI aliases verified; Python contains no CalculateZTest.
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"sum3_legacy_original_source_integrity" end time: Nov 23 13:09 E. Australia Standard Time
+"sum3_legacy_original_source_integrity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 23 13:09 E. Australia Standard Time

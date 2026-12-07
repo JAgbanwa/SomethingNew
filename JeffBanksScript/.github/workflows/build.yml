@@ -1,0 +1,115 @@
+name: Build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  windows-msvc:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify source SHA-256 manifest
+        run: python tools/verify_release_manifest.py
+      - name: Install static GMP/GMPXX (vcpkg)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = if ($env:VCPKG_INSTALLATION_ROOT) { $env:VCPKG_INSTALLATION_ROOT } else { $env:VCPKG_ROOT }
+          if (-not $root) { throw 'Windows runner lacks vcpkg; install it before configuring' }
+          & (Join-Path $root 'vcpkg.exe') install gmp:x64-windows-static
+          if ($LASTEXITCODE -ne 0) { throw 'Static GMP install failed' }
+          "VCPKG_ROOT=$root" | Out-File -FilePath $env:GITHUB_ENV -Append
+      - name: Configure (native Win32 + static GMP)
+        shell: pwsh
+        run: cmake -S . -B build-win32 -A x64 -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows-static
+      - name: Build (Release)
+        run: cmake --build build-win32 --config Release --parallel
+      - name: Test (Release)
+        run: ctest --test-dir build-win32 -C Release --output-on-failure
+      - name: Headless Windows application smoke test
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $out = Join-Path $env:RUNNER_TEMP 'sum3-acceptance'
+          New-Item -ItemType Directory -Force -Path $out | Out-Null
+          & ./build-win32/Release/sum3_slice_stats.exe --db data/examine.db --output "$out/census.csv"
+          if ($LASTEXITCODE -ne 0) { throw 'Native Windows census failed' }
+          $lines = (Get-Content "$out/census.csv" | Measure-Object -Line).Lines
+          if ($lines -ne 1991) { throw "Census row count differs: $lines" }
+          & ./build-win32/Release/sum3_audit.exe --db data/examine.db --report "$out/audit.txt" --json "$out/audit.json"
+          if ($LASTEXITCODE -ne 0) { throw "Native Windows audit failed: $LASTEXITCODE" }
+          $json = Get-Content "$out/audit.json" -Raw | ConvertFrom-Json
+          if ((Get-Content "$out/audit.txt" -Raw).Length -lt 200) { throw 'Empty audit report' }
+          & ./build-win32/Release/sum3_report.exe --db data/examine.db --output "$out/report.html" --sample-stride 8
+          if ($LASTEXITCODE -ne 0 -or (Get-Item "$out/report.html").Length -lt 2000) { throw 'Native Windows HTML report failed' }
+          & ./build-win32/Release/sumof3cubes.exe --db data/examine.db --sample-stride 14 --analyze 2> "$out/preview-stderr.log" | Set-Content "$out/preview.json"
+          if ($LASTEXITCODE -ne 0) { throw 'Native Windows preview analysis failed' }
+          $sample = Get-Content "$out/preview.json" -Raw | ConvertFrom-Json
+          if ($sample.previewBasePoints -lt 1 -or $sample.previewLowKAnchorsAdded -lt 1 -or $sample.referenceRows -ne 205160) { throw 'Native preview did not retain rare-K records' }
+          # A completed scientific artifact must never be truncated by a second exporter.
+          $before = (Get-FileHash "$out/census.csv" -Algorithm SHA256).Hash
+          & ./build-win32/Release/sum3_slice_stats.exe --db data/examine.db --output "$out/census.csv"
+          if ($LASTEXITCODE -eq 0) { throw 'No-clobber export unexpectedly succeeded' }
+          $after = (Get-FileHash "$out/census.csv" -Algorithm SHA256).Hash
+          if ($before -ne $after) { throw 'Existing census overwritten' }
+      - name: Build and verify portable Windows runtime archive
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          & cpack --config build-win32/CPackConfig.cmake -G ZIP -C Release -B dist
+          if ($LASTEXITCODE -ne 0) { throw 'CPack failed' }
+          # Match the package name actually emitted by CPack for the current
+          # CMake project version. The old hard-coded 8.12.0 filename caused
+          # the release job to fail after every successful 8.13.x build.
+          $archives = @(Get-ChildItem -LiteralPath dist -Filter 'SumOf3CubesStudio-*-Windows-x64.zip' -File)
+          if ($archives.Count -ne 1) { throw "Expected one Windows runtime archive, found $($archives.Count)" }
+          $archive = $archives[0]
+          if ($archive.Length -lt 1000000) { throw 'Unexpectedly small runtime archive' }
+          $unpack = Join-Path $env:RUNNER_TEMP 'sum3-portable-package'
+          Expand-Archive -LiteralPath $archive.FullName -DestinationPath $unpack -Force
+          $root = Join-Path $unpack $archive.BaseName
+          @('RUN_PORTABLE_WINDOWS.cmd','sum3_scanner_ui.exe','sumof3cubes.exe',
+            'sum3_scan_batch.exe','sum3_slice_stats.exe','sum3_report.exe','sum3_audit.exe',
+            'USER_MANUAL.pdf','PYTHON_VS_SCIENTIFIC_EXPLAINED.md',
+            'data/examine.db','examples/EXAMINE_FIELD_REPORT.html') | ForEach-Object {
+              if (!(Test-Path (Join-Path $root $_))) { throw "Missing portable asset: $_" }
+            }
+          # Smoke-test binaries *inside the extracted archive*, not the build tree.
+          $audit = Join-Path $unpack 'package_audit.txt'
+          $auditJson = Join-Path $unpack 'package_audit.json'
+          & (Join-Path $root 'sum3_audit.exe') --db (Join-Path $root 'data/examine.db') --report $audit --json $auditJson
+          if ($LASTEXITCODE -ne 0) { throw 'Packaged Windows audit failed' }
+          $report = Get-Content $auditJson -Raw | ConvertFrom-Json
+          if (!(Test-Path $audit) -or $report.inspectedRows -ne 205160) { throw 'Packaged dataset audit mismatch' }
+          Get-FileHash $archive.FullName -Algorithm SHA256 | Format-List | Out-String | Write-Output
+      - name: Upload Windows runtime release candidate
+        uses: actions/upload-artifact@v4
+        with:
+          name: sumof3cubes-windows-x64-release-candidate
+          path: dist/SumOf3CubesStudio-*-Windows-x64.zip
+          if-no-files-found: error
+      - name: Upload Windows smoke diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-headless-smoke
+          path: ${{ runner.temp }}/sum3-acceptance/
+          if-no-files-found: ignore
+
+  linux-headless:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify source SHA-256 manifest
+        run: python tools/verify_release_manifest.py
+      - name: Install SQLite development headers
+        run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev libgmp-dev
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Test
+        run: ctest --test-dir build --output-on-failure

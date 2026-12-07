@@ -1,0 +1,66 @@
+# Reference sample: Cubes71/Sum_of_Three_Cubes_Solutions_List, main, Sum_of_Three_Cubes_+--_-++_Solutions.txt
+# https://github.com/Cubes71/Sum_of_Three_Cubes_Solutions_List/blob/main/Sum_of_Three_Cubes_%2B--_-%2B%2B_Solutions.txt
+# Format: provenance X Y Z K; extra source columns omitted. These rows are exact integer cubic identities,
+# NOT promises that a nearest cube root of -(X^3+Y^3) recovers Z when K is nonzero.
+Cubes71 -12 11 11 934
+Cubes71 -11 10 10 669
+Cubes71 -10 9 9 458
+Cubes71 -9 8 8 295
+Cubes71 -8 7 7 174
+Cubes71 -7 6 6 89
+Cubes71 -6 5 5 34
+Cubes71 -5 4 4 3
+Cubes71 2 -1 -1 6
+Cubes71 3 -2 -2 11
+Cubes71 4 -3 -3 10
+Cubes71 2 0 0 8
+Cubes71 3 -1 -1 25
+Cubes71 4 -2 -2 48
+Cubes71 5 -3 -3 71
+Cubes71 6 -4 -4 88
+Cubes71 7 -5 -5 93
+Cubes71 8 -6 -6 80
+Cubes71 9 -7 -7 43
+Cubes71 -10 8 8 24
+Cubes71 -11 9 9 127
+Cubes71 -12 10 10 272
+Cubes71 -13 11 11 465
+Cubes71 -14 12 12 712
+Cubes71 2 -1 0 7
+Cubes71 3 -2 -1 18
+Cubes71 4 -3 -2 29
+Cubes71 5 -4 -3 34
+Cubes71 6 -5 -4 27
+Cubes71 7 -6 -5 2
+Cubes71 -8 7 6 47
+Cubes71 -9 8 7 126
+Cubes71 -10 9 8 241
+Cubes71 -11 10 9 398
+Cubes71 -12 11 10 603
+Cubes71 -13 12 11 862
+Cubes71 9 -8 -6 1
+Cubes71 -10 9 7 72
+Cubes71 -11 10 8 181
+Cubes71 -12 11 9 332
+Cubes71 7 -6 -4 63
+Cubes71 8 -7 -5 44
+Cubes71 9 -8 -5 92
+Cubes71 10 -9 -6 55
+Cubes71 -11 10 7 12
+Cubes71 14 -12 -10 16
+Cubes71 -15 13 11 153
+Cubes71 -17 14 13 28
+Cubes71 15 -12 -11 316
+Cubes71 -20 16 16 192
+# Supplementary widely published 1..78 cases from https://en.wikipedia.org/wiki/Cube_(algebra)#Sums_of_three_cubes
+# Variables reordered (permitted by commutativity) to +-- / -++ orientation and retained exact K.
+Published -12 10 9 1
+Published -3528875 3480205 1214928 2
+Published 15584139827 -15550555555 -2901096694 24
+Published 8866128975287528 -8778405442862239 -2736111468807040 33
+Published -159380 134476 117367 39
+Published -80538738812075974 80435758145817515 12602123297335631 42
+Published -61922712865 60702901317 23961292454 52
+Published -284650292555885 283450105697727 66229832190556 74
+Published -435203231 435203083 4381159 75
+Published 4271 -4126 -1972 87

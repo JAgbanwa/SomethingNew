@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d3e9c7c9-e466-36ac-b9b7-b58711d1d310" DefaultStartup="true">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_audit.vcxproj"/>
+		<BuildDependency Project="sum3_audit_core.vcxproj"/>
+		<BuildDependency Project="sum3_audit_tests.vcxproj"/>
+		<BuildDependency Project="sum3_cancellation_view_tests.vcxproj"/>
+		<BuildDependency Project="sum3_complete_slice_stats_tests.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_data_tests.vcxproj"/>
+		<BuildDependency Project="sum3_default_settings_tests.vcxproj"/>
+		<BuildDependency Project="sum3_delta_transport_tests.vcxproj"/>
+		<BuildDependency Project="sum3_exact_k_calibration_tests.vcxproj"/>
+		<BuildDependency Project="sum3_exact_order_tests.vcxproj"/>
+		<BuildDependency Project="sum3_fly_navigation_tests.vcxproj"/>
+		<BuildDependency Project="sum3_known_solution_z_tests.vcxproj"/>
+		<BuildDependency Project="sum3_large_gmp_ratio_tests.vcxproj"/>
+		<BuildDependency Project="sum3_native_legacy_dump.vcxproj"/>
+		<BuildDependency Project="sum3_native_scan_view_integrity_tests.vcxproj"/>
+		<BuildDependency Project="sum3_pottus_method_toggle_tests.vcxproj"/>
+		<BuildDependency Project="sum3_preview_sampling_tests.vcxproj"/>
+		<BuildDependency Project="sum3_ratio_precision_tests.vcxproj"/>
+		<BuildDependency Project="sum3_real_db_tests.vcxproj"/>
+		<BuildDependency Project="sum3_report.vcxproj"/>
+		<BuildDependency Project="sum3_research_views_tests.vcxproj"/>
+		<BuildDependency Project="sum3_scan_batch.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+		<BuildDependency Project="sum3_scanner_tests.vcxproj"/>
+		<BuildDependency Project="sum3_scanner_ui.vcxproj"/>
+		<BuildDependency Project="sum3_scene_bounds_tests.vcxproj"/>
+		<BuildDependency Project="sum3_scientific_integrity_tests.vcxproj"/>
+		<BuildDependency Project="sum3_scientific_malformed_tests.vcxproj"/>
+		<BuildDependency Project="sum3_signed_y_numeric_order_tests.vcxproj"/>
+		<BuildDependency Project="sum3_slice_core.vcxproj"/>
+		<BuildDependency Project="sum3_slice_stats.vcxproj"/>
+		<BuildDependency Project="sum3_sqlite_64bit_rowid_tests.vcxproj"/>
+		<BuildDependency Project="sum3_staged_output_tests.vcxproj"/>
+		<BuildDependency Project="sum3_viewer_layout_tests.vcxproj"/>
+		<BuildDependency Project="sum3_visual_analytics_tests.vcxproj"/>
+		<BuildDependency Project="sumof3cubes.vcxproj"/>
+	</Project>
+	<Project Path="Continuous.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="82f5a99f-cf9d-3d7f-9872-49ac1239c0bd">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="Experimental.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3b364d50-b74f-355d-87e0-0bddf347952b">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="INSTALL.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="df273113-ada4-3bc7-acb6-063f8e5381f6">
+		<BuildDependency Project="ALL_BUILD.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="Nightly.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="adeb9532-d8ce-33b6-af98-e03acfb7fba3">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="NightlyMemoryCheck.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="ae196232-8bd8-3f23-82f7-2d2c52ce4315">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="PACKAGE.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="b2a54b51-7906-37c2-8910-90d333defc40">
+		<BuildDependency Project="ALL_BUILD.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="RUN_TESTS.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="1f708d24-752d-3d69-a2d2-9944f49c01be">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f968d252-916a-358f-992a-5d38baff2240"/>
+	<Project Path="sum3_audit.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8dbd3e9b-a239-357f-bba3-cbfee4d79c62">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_audit_core.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_audit_core.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="b495c4c5-3278-349e-8a17-735ede54161a">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_audit_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6dda322c-693a-3975-a947-f2d8cfa00298">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_audit_core.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_cancellation_view_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="2b1f8fce-a394-36d6-9e99-20b0ada6f3aa">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_complete_slice_stats_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d02b4786-dfea-3882-ad72-3201a8e8769d">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+		<BuildDependency Project="sum3_slice_core.vcxproj"/>
+	</Project>
+	<Project Path="sum3_data.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6fe2a5e8-c6b5-3291-8ea8-ffad158ae33e">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sum3_data_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3b7adfd1-7fb8-387c-b55e-33fb481d3147">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_default_settings_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="777b709f-8fe9-34f3-a84d-5907609db963">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sum3_delta_transport_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7bde7ff7-9977-3fdf-8618-4f6ac5da8680">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sum3_exact_k_calibration_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0b5094c1-8021-3544-aa16-d8c10ce840b3">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_exact_order_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="38f871a5-b0e9-393f-a6cb-c2ae161474b1">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_fly_navigation_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7eeb7892-edfc-327f-8c8c-00fc9d03d959">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sum3_known_solution_z_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="2675295a-337c-3fab-abf3-3946a8fd27f0">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_large_gmp_ratio_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8d9b89c9-b7db-30cf-a97c-2658e0633cf1">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_native_legacy_dump.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="c2bd0362-b4af-3a22-a1bc-b29efb44330e">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_native_scan_view_integrity_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="75bd882c-d84e-34d5-9d8d-fa76ed4ad5e2">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_pottus_method_toggle_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="10ceb755-12f4-36b2-b87b-595dce605ee5">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_audit_core.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_preview_sampling_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="54642c16-1f5b-3569-8024-8f3d2acb5c4b">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_ratio_precision_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="edc27bdc-dde3-388f-b628-bf4ac70e770c">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_real_db_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="40ce8253-8d27-300d-942f-b9401fe467d9">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_report.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d162b1b7-7727-3a5a-95ee-0a4de3bb5cf9">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_research_views_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="961dd9c1-4b85-3ce4-845c-1d39bd720c18">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_scan_batch.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8ff614c6-f08b-3f17-afa2-8fe3dc209d7b">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_scanner.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4c914770-9a41-3c40-9ffb-f7612dcda0fa">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sum3_scanner_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="9c022d20-93d8-3ce0-96a3-8163fb0107fa">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_scanner_ui.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="012885ed-6bb8-32d2-b2a8-38c3ae67c7d1">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_scene_bounds_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="751f4100-dba7-33fa-a655-a794f68e06d5">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_scientific_integrity_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="61aa8325-9808-328c-a4ba-5578d8256bb4">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_scientific_malformed_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="9b870f27-b268-3ee7-850b-6bb15540fd2e">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_signed_y_numeric_order_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="36a90c57-89f6-3cb7-aef0-67f59686ace6">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_scanner.vcxproj"/>
+	</Project>
+	<Project Path="sum3_slice_core.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d0b4377e-b6d7-3ac1-8a3f-46bce58a8f0f">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_slice_stats.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="64228eae-968c-3c84-a00b-3576c65b8b49">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+		<BuildDependency Project="sum3_slice_core.vcxproj"/>
+	</Project>
+	<Project Path="sum3_sqlite_64bit_rowid_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="a40b2602-f900-30f6-bfde-d83b84516df1">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sum3_staged_output_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8d14b64f-ecb8-3d62-9252-b133c8d800a3">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sum3_viewer_layout_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="213a5e17-11df-3eb8-a945-8c9005b06088">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sum3_visual_analytics_tests.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="5c9a6a8a-2a48-3749-80cc-b78bf4e9b0d0">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+	<Project Path="sumof3cubes.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="5a3d662e-55ec-31c1-8f75-0dcba84766b9">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sum3_data.vcxproj"/>
+	</Project>
+</Solution>
